@@ -1,0 +1,172 @@
+.att-container {
+  max-width: 1100px;
+}
+
+.att-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.att-header h2 {
+  color: #1f2937;
+  margin: 0;
+}
+
+.att-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.att-form h3 {
+  margin: 0 0 12px;
+  color: #1f2937;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.filters-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.filters-bar input,
+.filters-bar select {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+}
+
+.att-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.att-table thead {
+  background: #1e1b4b;
+}
+
+.att-table th {
+  color: #fff;
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.att-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+  font-size: 14px;
+}
+
+.att-table tbody tr:hover {
+  background: #f9f9ff;
+}
+
+.att-table small {
+  color: #888;
+  font-size: 12px;
+}
+
+.att-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.att-badge.present {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.att-badge.absent {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.att-badge.leave {
+  background: #fef9c3;
+  color: #a16207;
+}
+
+.att-badge.half-day {
+  background: #e0e7ff;
+  color: #4338ca;
+}
+
+.att-loading,
+.att-error,
+.att-empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.att-error {
+  color: #b91c1c;
+}
+
+/* Buttons (agar Employees.css se na aaye) */
+.add-btn {
+  padding: 8px 16px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.delete-btn {
+  padding: 6px 12px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
